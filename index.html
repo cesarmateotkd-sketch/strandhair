@@ -1014,7 +1014,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="hero-badges">
     <span class="badge">✓ 12 hair types covered</span>
     <span class="badge">✓ Ordered step-by-step routine</span>
-    <span class="badge">✓ Real review data</span>
+    <span class="badge">✓ Ingredient-checked picks</span>
     <span class="badge">✓ Video tutorials included</span>
   </div>
   <a href="#selector" class="cta-btn">Find My Hair Type →</a>
@@ -1578,7 +1578,8 @@ const _tp = new URLSearchParams(window.location.search).get('type');
 if (_tp) {
   _loadQuiz(() => {
     const card = document.querySelector(`[data-type="${_tp}"]`);
-    if (card) { _selectHair(card, _tp); _showResults(true); }
+    // Links from our own posts carry ?src= and scroll to the routine; shared links stay at the top
+    if (card) { _selectHair(card, _tp); _showResults(!new URLSearchParams(window.location.search).get('src')); }
   });
 }
 </script>

@@ -5,7 +5,7 @@ Added Dec 1, 2026. These are copies, not live installs, so they only change when
 ## Marketing skills (Corey Haines)
 - Source: https://github.com/coreyhaines31/marketingskills (commit 2bf95ed), MIT licence.
 - Copied: link-building, public-relations, lead-magnets, popups, ai-seo. Their evals folders were left out.
-- These skills look for `.claude/product-marketing.md` for context. Strand doesn't have one yet.
+- These skills read `.claude/product-marketing.md` for context (added Dec 1, 2026; update its numbers with the Monday cycle).
 - Strand rule that overrides link-building: unpaid links only. Ignore its paid guest-post marketplaces.
 
 ## Claude SEO (Agrici Daniel)

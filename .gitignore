@@ -4,6 +4,12 @@
 !.claude/learnings.md
 !.claude/indexing-queue.md
 !.claude/youtube/
+!.claude/agents/
+!.claude/claude-seo/
+.claude/claude-seo/.venv/
+.claude/claude-seo/.venv.*/
+.claude/claude-seo/runtime-state.json
+.claude/claude-seo/.setup.lock
 
 # Python bytecode
 __pycache__/

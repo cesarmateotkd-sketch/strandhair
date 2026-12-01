@@ -32,7 +32,10 @@ Monetization: Amazon Associates affiliate commissions + Google AdSense (not appl
 │   └── *.html              # 56 posts
 └── .claude/
     ├── settings.json       # Permission allow rules (committed)
-    └── skills/             # frontend-design, ga-report
+    ├── skills/             # frontend-design, ga-report, plus third-party marketing and SEO skills
+    │                       #   (see .claude/skills/THIRD-PARTY.md; run /seo setup once per session before /seo)
+    ├── agents/             # Claude SEO audit subagents
+    └── claude-seo/         # Claude SEO runtime scripts (its .venv is gitignored)
 ```
 
 List current posts with `ls blog/*.html`; the blog index is the canonical ordered list.

@@ -14,3 +14,6 @@
 # Python bytecode
 __pycache__/
 *.pyc
+.claude/claude-seo/ms-playwright/*/
+.claude/claude-seo/ms-playwright/.links/*
+!.claude/claude-seo/ms-playwright/.links/dea531899587c6002236e7e2d7687e309307f93f

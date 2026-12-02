@@ -18,3 +18,10 @@ Added Dec 1, 2026. These are copies, not live installs, so they only change when
 
 ## Updating
 Re-copy from the source repos at a newer commit, re-apply the path rewrite and the Strand install note in `.claude/skills/seo/SKILL.md`, and read the diff before committing.
+
+## Watch (Bradley Bonanno)
+- Source: https://github.com/bradautomates/claude-video (commit 03ceb42, version 0.3.2), folder `skills/watch`, MIT licence (copy in `.claude/skills/watch/LICENSE`). Added Dec 2, 2026.
+- Lets Claude watch a YouTube or TikTok video (yt-dlp download, then the Gemini API). Needs `pip install -U yt-dlp` and ffmpeg in each new session.
+- Engine: Gemini, with `GEMINI_API_KEY` from the GigUp environment. Set `WATCH_GEMINI_MODEL=gemini-3.5-flash-lite`: it's the only model this key can use right now (the skill defaults to gemini-3.7-flash).
+- Where data goes, checked Dec 2: the video site (via yt-dlp) and Google's Gemini API (generativelanguage.googleapis.com). Gemini's free tier may use inputs to improve Google's products. Also in the code, only if used: `whisper.py` sends audio to Groq or OpenAI when `GROQ_API_KEY` or `OPENAI_API_KEY` is set (neither is); `setup.py --install-whisperx` downloads uv (astral.sh), PyTorch and WhisperX. Strand uses neither; stick to the Gemini engine.
+- The skill looks for keys in the environment, then `~/.config/watch/.env`, then a `.env` in the working directory. `.env` files are gitignored here; never put the key in the repo.

@@ -14,3 +14,6 @@
 # Python bytecode
 __pycache__/
 *.pyc
+# Never commit API keys (the watch skill reads a project .env)
+.env
+**/.env

@@ -18,3 +18,7 @@ __pycache__/
 .claude/claude-seo/ms-playwright/*/
 .claude/claude-seo/ms-playwright/.links/*
 !.claude/claude-seo/ms-playwright/.links/dea531899587c6002236e7e2d7687e309307f93f
+
+# Never commit API keys (the watch skill reads a project .env)
+.env
+**/.env

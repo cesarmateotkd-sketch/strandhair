@@ -393,29 +393,20 @@ function buildVideoBlock(type, stepName) {
 // the Waves & Curls checklist for 2A-3C. Same Mailchimp form as the blog posts;
 // Mailchimp sends subscribers to /checklist.html, which offers both PDFs and puts
 // the one matching localStorage 'strand_type' first.
-// Signup at the quiz result. Mode 'soft' (box right under the routine summary) or
-// 'firm' (steps 2+ locked until an email is entered). ?signup=soft|firm overrides it for previews.
-const SIGNUP_MODE_DEFAULT = 'soft';
-function signupMode() {
-  try { const m = new URLSearchParams(location.search).get('signup'); if (m === 'soft' || m === 'firm') return m; } catch (e) {}
-  return SIGNUP_MODE_DEFAULT;
-}
-function isUnlocked() { try { return localStorage.getItem('strand_unlocked') === '1'; } catch (e) { return false; } }
+// Signup at the quiz result: email-only box right under the routine summary (owner chose this 'soft' version, Dec 3).
+function isSubscribed() { try { return localStorage.getItem('strand_subscribed') === '1'; } catch (e) { return false; } }
 
-function buildChecklistSignup(type, mode, onDone) {
+function buildChecklistSignup(type) {
   const wrap = document.createElement('section');
   wrap.className = 'quiz-signup';
   wrap.setAttribute('aria-labelledby', 'quizSignupHeading');
   wrap.style.cssText = 'margin:8px 0 40px;padding:32px 24px;background:#3D2B1F;border-radius:4px;text-align:center;';
   const isType4 = /^4/.test(type);
   const name = isType4 ? 'the 4C Wash Day Checklist' : 'the Waves &amp; Curls Wash Day Checklist';
-  const firm = mode === 'firm';
-  const kicker = firm ? 'Your full routine' : 'Free printable';
-  const head = firm ? `Unlock your full ${type} routine` : `Keep your ${type} routine on one page`;
-  const sub = firm
-    ? `Enter your email to see every step, with the why and the videos. You'll also get ${name}, free (it opens in a new tab).`
-    : `Get ${name}: every wash day step in order, on one printable page for the bathroom mirror. It opens in a new tab, so your routine stays here.`;
-  const btn = firm ? 'Unlock my routine &rarr;' : 'Send me the checklist &rarr;';
+  const kicker = 'Free printable';
+  const head = `Keep your ${type} routine on one page`;
+  const sub = `Get ${name}: every wash day step in order, on one printable page for the bathroom mirror. It opens in a new tab, so your routine stays here.`;
+  const btn = 'Send me the checklist &rarr;';
   wrap.innerHTML = `
     <p style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#C4945A;margin:0 0 12px;font-family:'DM Sans',sans-serif;">${kicker}</p>
     <h3 id="quizSignupHeading" style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(22px,4vw,30px);font-weight:400;color:#FAF7F2;margin:0 0 8px;line-height:1.2;">${head}</h3>
@@ -432,12 +423,11 @@ function buildChecklistSignup(type, mode, onDone) {
   `;
   const form = wrap.querySelector('form');
   form.addEventListener('submit', () => {
-    try { localStorage.setItem('strand_type', type); localStorage.setItem('strand_unlocked', '1'); } catch (e) {}
-    if (typeof gtag === 'function') gtag('event', 'sign_up', { method: firm ? 'quiz_gate' : 'quiz_results', hair_type: type });
+    try { localStorage.setItem('strand_type', type); localStorage.setItem('strand_subscribed', '1'); } catch (e) {}
+    if (typeof gtag === 'function') gtag('event', 'sign_up', { method: 'quiz_results', hair_type: type });
     // The form opens Mailchimp in a new tab; confirm here once it has been sent.
     setTimeout(() => {
-      form.outerHTML = `<p style="font-family:'DM Sans',sans-serif;font-size:16px;color:#FAF7F2;margin:4px 0 0;">You're in. Your checklist opened in a new tab.${firm ? ' Your full routine is below.' : ''}</p>`;
-      if (onDone) onDone();
+      form.outerHTML = `<p style="font-family:'DM Sans',sans-serif;font-size:16px;color:#FAF7F2;margin:4px 0 0;">You're in. Your checklist opened in a new tab.</p>`;
     }, 50);
   });
   return wrap;
@@ -517,11 +507,7 @@ function _showResults(skipScroll) {
   container.appendChild(buildShopRoutine(selectedType, data));
   if (/^4[ABC]$/.test(selectedType)) container.appendChild(buildGuideOffer(selectedType));
 
-  const canSignup = /^[234][ABC]$/.test(selectedType);
-  const mode = signupMode();
-  const gated = canSignup && mode === 'firm' && !isUnlocked();
-  let lock = null;
-  if (canSignup && mode === 'soft' && !isUnlocked()) container.appendChild(buildChecklistSignup(selectedType, 'soft'));
+  if (/^[234][ABC]$/.test(selectedType) && !isSubscribed()) container.appendChild(buildChecklistSignup(selectedType));
 
   data.steps.forEach((step, i) => {
     const div = document.createElement('div');
@@ -552,22 +538,7 @@ function _showResults(skipScroll) {
       </div>
       ${buildVideoBlock(key, step.step)}
     `;
-    if (gated && i >= 1) {
-      if (!lock) {
-        lock = document.createElement('div');
-        lock.className = 'routine-locked';
-        lock.style.cssText = 'position:relative;max-height:340px;overflow:hidden;filter:blur(5px);pointer-events:none;user-select:none;';
-        lock.setAttribute('aria-hidden', 'true');
-        const gate = buildChecklistSignup(selectedType, 'firm', () => {
-          lock.removeAttribute('style'); lock.removeAttribute('aria-hidden');
-        });
-        container.appendChild(gate);
-        container.appendChild(lock);
-      }
-      lock.appendChild(div);
-    } else {
-      container.appendChild(div);
-    }
+    container.appendChild(div);
   });
 
   const resultsEl = document.getElementById('results');

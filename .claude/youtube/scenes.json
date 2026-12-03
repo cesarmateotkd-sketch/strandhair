@@ -547,5 +547,165 @@
     "size": 130
    }
   ]
+ },
+ "silicones": {
+  "tag": "MYTH CHECK #06",
+  "source": "Source: Gavazzoni Dias, Hair Cosmetics: An Overview, Int J Trichology 2015 (PMID 25878443).",
+  "scenes": [
+   {
+    "from": 0,
+    "kind": "statement",
+    "label": "THE MYTH",
+    "text": "\u201cSilicones damage hair.\u201d",
+    "size": 124,
+    "stamp": "NOT SUPPORTED",
+    "sy": 1060,
+    "st": 2.6
+   },
+   {
+    "from": 2,
+    "kind": "ledger",
+    "title": "THE EVIDENCE",
+    "rows": [
+     [
+      "Most-used conditioning ingredient",
+      "dimethicone",
+      "q"
+     ]
+    ]
+   },
+   {
+    "from": 3,
+    "kind": "ledger",
+    "title": "WHAT IT DOES",
+    "lag": 1.2,
+    "rows": [
+     [
+      "Coats each strand",
+      "yes",
+      "ok"
+     ],
+     [
+      "Shields from friction",
+      "yes",
+      "ok"
+     ]
+    ]
+   },
+   {
+    "from": 4,
+    "kind": "ledger",
+    "title": "STUDIES SHOWING DAMAGE",
+    "rows": [
+     [
+      "Found",
+      "0",
+      "no"
+     ]
+    ]
+   },
+   {
+    "from": 5,
+    "kind": "statement",
+    "label": "THE CATCH",
+    "text": "Heavy leave-ins can build up.",
+    "size": 120
+   },
+   {
+    "from": 6,
+    "kind": "statement",
+    "label": "THE FIX",
+    "text": "Clarify now and then.",
+    "size": 130
+   },
+   {
+    "from": 7,
+    "kind": "statement",
+    "label": "THE MYTH",
+    "text": "\u201cSilicones damage hair.\u201d",
+    "size": 124
+   }
+  ]
+ },
+ "curltype": {
+  "tag": "MYTH CHECK #07",
+  "source": "Source: Mkentane et al., Geometric classification of scalp hair, PLoS One 2017 (PMID 28570555).",
+  "scenes": [
+   {
+    "from": 0,
+    "kind": "statement",
+    "label": "THE MYTH",
+    "text": "\u201cYour curl type is a measurement.\u201d",
+    "size": 118,
+    "stamp": "NOT SUPPORTED",
+    "sy": 1060,
+    "st": 2.6
+   },
+   {
+    "from": 1,
+    "kind": "ledger",
+    "title": "THE STUDY",
+    "lag": 1.0,
+    "rows": [
+     [
+      "Curl groups",
+      "8",
+      "q"
+     ],
+     [
+      "Sorted by",
+      "trained raters",
+      "q"
+     ]
+    ]
+   },
+   {
+    "from": 2,
+    "kind": "statement",
+    "label": "RESULT",
+    "text": "They often disagreed.",
+    "size": 130
+   },
+   {
+    "from": 3,
+    "kind": "ledger",
+    "title": "10 HAIRS PER VOLUNTEER",
+    "rows": [
+     [
+      "All in the same group",
+      "0 people",
+      "no"
+     ]
+    ]
+   },
+   {
+    "from": 4,
+    "kind": "statement",
+    "label": "REAL HEADS",
+    "text": "Most mix more than one pattern.",
+    "size": 120
+   },
+   {
+    "from": 5,
+    "kind": "statement",
+    "label": "1A TO 4C",
+    "text": "A shared language, not a lab result.",
+    "size": 112
+   },
+   {
+    "from": 6,
+    "kind": "statement",
+    "label": "INSTEAD",
+    "text": "Care section by section.",
+    "size": 124
+   },
+   {
+    "from": 7,
+    "kind": "statement",
+    "label": "THE MYTH",
+    "text": "\u201cYour curl type is a measurement.\u201d",
+    "size": 118
+   }
+  ]
  }
 }

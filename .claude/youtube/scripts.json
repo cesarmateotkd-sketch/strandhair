@@ -145,5 +145,51 @@
    31.14,
    33.54
   ]
+ },
+ "silicones": {
+  "lines": [
+   "Silicones aren't ruining your hair.",
+   "That's the myth.",
+   "Dimethicone is the most widely used conditioning ingredient in hair care.",
+   "It coats each strand and protects it from rubbing and friction.",
+   "We found no study showing silicones damage hair.",
+   "The catch: some rinse out less easily, so heavy leave-ins can build up.",
+   "A clarifying shampoo now and then removes it.",
+   "So, are silicones really the enemy?"
+  ],
+  "t": [
+   0.0,
+   2.2,
+   3.4,
+   7.88,
+   11.47,
+   14.42,
+   18.65,
+   21.62,
+   23.91
+  ]
+ },
+ "curltype": {
+  "lines": [
+   "Your curl type isn't a measurement.",
+   "Researchers had trained raters sort hair into eight curl groups.",
+   "They often disagreed.",
+   "And no volunteer had all ten sampled hairs in the same group.",
+   "Most heads mix more than one pattern.",
+   "So 1A to 4C is a useful shared language, not a lab result.",
+   "Care for the hair you see, section by section.",
+   "So, what's your curl type, really?"
+  ],
+  "t": [
+   0.0,
+   2.22,
+   6.0,
+   7.65,
+   11.54,
+   13.83,
+   18.04,
+   20.77,
+   22.74
+  ]
  }
 }

@@ -25,3 +25,7 @@ Dec 3 scripts (not voiced yet: Higgsfield credits 0, Gia voice blocked; waiting 
 Dec 3: voiced with Kokoro (free, open-source, voice af_heart, run in the cloud session; owner chose "use a free voice" since Higgsfield and vidIQ credits are 0). Rendered and staged as vidIQ drafts, waiting for the owner's approval to schedule:
 6 silicones postId 7f6b3404-dc1f-4acd-821a-95ed1b8cc7c0 rev 8da3567d  planned Sun Dec 6 7pm ET
 7 curltype  postId 1c3bad98-0df2-48fb-a2fa-cfea3be1ad69 rev c8388acd  planned Tue Dec 8 7pm ET
+Uploaded Dec 3 via vidIQ (owner approved "Approve both"), private until 7 pm ET:
+6 silicones https://www.youtube.com/watch?v=w0qSn8SQ3JY  Dec 6
+7 curltype  https://www.youtube.com/watch?v=-VzPBEYcYCo  Dec 8
+Owner to-do: set "Altered or synthetic content" to Yes on both in YouTube Studio.

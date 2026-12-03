@@ -16,3 +16,9 @@ Higgsfield free credits: 6 used for these two voiceovers (balance now ~0).
 Uploaded Nov 28 via vidIQ (owner approved), public at 7 pm ET:
 4 castor   https://www.youtube.com/watch?v=eWTJuZ7bKtw  Dec 2
 5 breakage https://www.youtube.com/watch?v=ekuXDguM0dA  Dec 4
+
+Dec 3 scripts (not voiced yet: Higgsfield credits 0, Gia voice blocked; waiting on the owner's choice):
+6 silicones (myths #silicones; Int J Trichology 2015, PMID 25878443). Planned Sun Dec 6, 7 pm ET.
+  Silicones aren't ruining your hair. / That's the myth. / Dimethicone is the most widely used conditioning ingredient in hair care. / It coats each strand and protects it from rubbing and friction. / We found no study showing silicones damage hair. / The catch: some rinse out less easily, so heavy leave-ins can build up. / A clarifying shampoo now and then removes it. / So, are silicones really the enemy?
+7 curl type (myths #typing-science; PLoS One 2017, PMID 28570555). Planned Tue Dec 8, 7 pm ET.
+  Your curl type isn't a measurement. / Researchers had trained raters sort hair into eight curl groups. / They often disagreed. / And no volunteer had all ten sampled hairs in the same group. / Most heads mix more than one pattern. / So 1A to 4C is a useful shared language, not a lab result. / Care for the hair you see, section by section. / So, what's your curl type, really?

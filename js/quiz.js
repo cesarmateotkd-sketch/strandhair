@@ -26,7 +26,7 @@ const routines = {
       ]},
       { step:'Conditioner', why:'Lightweight only — mid-lengths to ends, never at roots', products:[
         { brand:'Pantene', name:'Aqua Light Conditioner', why:'Light conditioner for fine hair; budget price', asin:'', emoji:'🫙' },
-        { brand:'Briogeo', name:'Don\'t Despair, Repair! Conditioner', why:'Moisturizing conditioner for dry or damaged fine hair', asin:'B08PTN21MK', emoji:'🫙' },
+        { brand:'Briogeo', name:'Don\'t Despair, Repair! Conditioner', why:'Moisturizing conditioner for dry or damaged fine hair', asin:'', emoji:'🫙' },
         { brand:'Kérastase', name:'Nutritive Lait Vital Conditioner', why:'Luxury light conditioner', asin:'B0BZZLS9HH', emoji:'🫙' }
       ]},
       { step:'Volumizing Spray', why:'Apply to damp roots before blow-drying for all-day lift', products:[
@@ -48,7 +48,7 @@ const routines = {
       { step:'Conditioner', why:'Finger-detangle while in, rinse 80% — leave a little in', products:[
         { brand:'Aussie', name:'Miracle Moist Conditioner', why:'Budget moisturizing conditioner', asin:'B07KRS9JG1', emoji:'🫙' },
         { brand:'SheaMoisture', name:'Coconut & Hibiscus Curl & Shine Conditioner', why:'Matching conditioner for the Curl & Shine shampoo', asin:'B00EUMC62O', emoji:'🫙' },
-        { brand:'Briogeo', name:'Curl Charisma Rice Amino + Avocado Leave-In', why:'Premium leave-in defining cream', asin:'B00MGV01YQ', emoji:'🫙' }
+        { brand:'Briogeo', name:'Curl Charisma Rice Amino + Avocado Leave-In', why:'Premium leave-in defining cream', asin:'', emoji:'🫙' }
       ]},
       { step:'Leave-In Conditioner', why:'Apply to soaking wet hair before any stylers', products:[
         { brand:'Not Your Mother\'s', name:'Curl Talk Leave-In Conditioner', why:'Light drugstore leave-in for waves', asin:'', emoji:'💧' },
@@ -72,7 +72,7 @@ const routines = {
         { brand:'DevaCurl', name:'No-Poo Zero Lather Shampoo', why:'Non-lathering cleanser for curls; premium price', asin:'B097FCPX51', emoji:'🧴' }
       ]},
       { step:'Deep Conditioner', why:'Weekly — leave 15–30 min under a shower cap with heat', products:[
-        { brand:'Briogeo', name:'Don\'t Despair, Repair! Deep Mask', why:'Deep conditioning mask for dry or damaged hair', asin:'B00J4R760C', emoji:'🎭' },
+        { brand:'Briogeo', name:'Don\'t Despair, Repair! Deep Mask', why:'Deep conditioning mask for dry or damaged hair', asin:'', emoji:'🎭' },
         { brand:'SheaMoisture', name:'Manuka Honey & Mafura Oil Masque', why:'Budget deep conditioning mask', asin:'B07NSZHMWD', emoji:'🎭' },
         { brand:'Camille Rose', name:'Algae Renew Deep Conditioning Mask', why:'Deep conditioning mask for softness', asin:'B006FJKK1Y', emoji:'🎭' }
       ]},
@@ -177,7 +177,7 @@ const routines = {
       { step:'Sulfate-Free Shampoo', why:'Wash 2–3x weekly — sulfates strip the natural oils that define fine waves', products:[
         { brand:'Garnier', name:'Fructis Curl Nourish Sulfate-Free Shampoo', why:'Gentle and lightweight — preserves fine wave pattern without residue', asin:'B0FS9NRQST', emoji:'🧴' },
         { brand:'Not Your Mother\'s', name:'Curl Talk Shampoo', why:'Drugstore sulfate-free shampoo for waves', asin:'', emoji:'🧴' },
-        { brand:'Briogeo', name:'Curl Charisma Shampoo', why:'Clean ingredients, no sulfates — gentle enough for fine 2A strands', asin:'B07JG9R66S', emoji:'🧴' }
+        { brand:'Briogeo', name:'Curl Charisma Shampoo', why:'Clean ingredients, no sulfates — gentle enough for fine 2A strands', asin:'', emoji:'🧴' }
       ]},
       { step:'Lightweight Conditioner', why:'Apply ends-only on 2A — even mid-shaft can weigh fine waves flat', products:[
         { brand:'Herbal Essences', name:'bio:renew Curl Defining Conditioner', why:'Super lightweight rinse-out — just enough slip without flattening', asin:'', emoji:'🫙' },
@@ -227,7 +227,7 @@ const routines = {
         { brand:'Pattern Beauty', name:'Cleansing Shampoo', why:'Tracee Ellis Ross\'s curl brand — formulated specifically for Type 3 spirals', asin:'B0CBQQNBPR', emoji:'🧴' }
       ]},
       { step:'Conditioner', why:'Detangle with fingers while conditioner is in — rinse out fully for 3A', products:[
-        { brand:'Briogeo', name:'Curl Charisma Rice Amino + Avocado Leave-In', why:'Light enough for 3A spirals — adds definition without weighing large curls down', asin:'B00MGV01YQ', emoji:'🫙' },
+        { brand:'Briogeo', name:'Curl Charisma Rice Amino + Avocado Leave-In', why:'Light enough for 3A spirals — adds definition without weighing large curls down', asin:'', emoji:'🫙' },
         { brand:'SheaMoisture', name:'Coconut & Hibiscus Curl & Shine Conditioner', why:'Moisture + definition without heaviness — perfect for 3A curl size', asin:'B00EUMC62O', emoji:'🫙' },
         { brand:'Ouidad', name:'Moisture Lock Leave-In Conditioner', why:'Premium light leave-in for curls', asin:'B002HM3EM0', emoji:'🫙' }
       ]},
@@ -239,7 +239,7 @@ const routines = {
       { step:'Light Curl Cream', why:'Rake through sections and scrunch — use less product than you think you need for 3A', products:[
         { brand:'SheaMoisture', name:'Coconut & Hibiscus Curl Enhancing Smoothie', why:'Use a small amount on 3A to define without weighing down', asin:'B07NQJWQYY', emoji:'🌀' },
         { brand:'Cantu', name:'Shea Butter Coconut Curling Cream', why:'Best budget curl cream — excellent for 3A when used sparingly', asin:'B01LTIAU6A', emoji:'🌀' },
-        { brand:'DevaCurl', name:'SuperCream Coconut Curl Styler', why:'Curl-specific formula — defines 3A spirals without the crunch', asin:'B098VG4VJC', emoji:'🌀' }
+        { brand:'DevaCurl', name:'SuperCream Coconut Curl Styler', why:'Curl-specific formula — defines 3A spirals without the crunch', asin:'', emoji:'🌀' }
       ]}
     ]
   },
@@ -254,7 +254,7 @@ const routines = {
       ]},
       { step:'Deep Conditioner', why:'Weekly — apply generously, cover with a shower cap, and leave 20–30 min', products:[
         { brand:'SheaMoisture', name:'Manuka Honey & Mafura Oil Masque', why:'Budget deep conditioning mask', asin:'B07NSZHMWD', emoji:'🎭' },
-        { brand:'Briogeo', name:'Don\'t Despair, Repair! Deep Conditioning Mask', why:'Premium deep conditioning mask', asin:'B00J4R760C', emoji:'🎭' },
+        { brand:'Briogeo', name:'Don\'t Despair, Repair! Deep Conditioning Mask', why:'Premium deep conditioning mask', asin:'', emoji:'🎭' },
         { brand:'Camille Rose', name:'Algae Renew Deep Conditioning Mask', why:'Deep conditioning mask for softness', asin:'B006FJKK1Y', emoji:'🎭' }
       ]},
       { step:'Leave-In Conditioner', why:'Apply to sopping wet hair — 3C needs more leave-in than looser curl types', products:[
@@ -289,7 +289,7 @@ const routines = {
       { step:'Deep Conditioner', why:'Non-negotiable weekly step — apply generously and sit under heat 20–30 min', products:[
         { brand:'Aussie', name:'3 Minute Miracle Moist Deep Conditioner', why:'Budget deep conditioner for Type 4 coils', asin:'B07NR2B9HS', emoji:'🎭' },
         { brand:'SheaMoisture', name:'Manuka Honey & Mafura Oil Masque', why:'Deep conditioning mask with honey and mafura oil', asin:'B07NSZHMWD', emoji:'🎭' },
-        { brand:'Briogeo', name:'Don\'t Despair, Repair! Deep Conditioning Mask', why:'Premium deep conditioning mask', asin:'B00J4R760C', emoji:'🎭' }
+        { brand:'Briogeo', name:'Don\'t Despair, Repair! Deep Conditioning Mask', why:'Premium deep conditioning mask', asin:'', emoji:'🎭' }
       ]},
       { step:'Leave-In Conditioner (L in LOC)', why:'Apply generously to wet hair — this is the water layer that moisturizes from within', products:[
         { brand:'Mielle Organics', name:'Pomegranate & Honey Leave-In', why:'Leave-in for the L step; layer a cream on top for dense coils', asin:'B075PTHVKN', emoji:'💧' },

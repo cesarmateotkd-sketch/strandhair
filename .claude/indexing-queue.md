@@ -15,37 +15,39 @@ Ranked best first. The daily check-in hands the owner the next 10 rows with stat
 | 9 | https://hairtypequiz.hair/blog/3a-hair-care-routine.html | evidence pass Nov 24 | asked 2026-11-25 | Submitted and indexed, last read 2026-11-09 |
 | 10 | https://hairtypequiz.hair/blog/pre-poo-treatment-natural-hair.html | claim fixes Nov 24 | asked 2026-11-25 | Submitted and indexed, last read 2026-11-10 |
 | 11 | https://hairtypequiz.hair/blog/best-products-for-4c-hair.html | evidence pass Nov 24, affiliate roundup, pos 17.1 | asked 2026-11-25 | Submitted and indexed, last read 2026-11-11 |
-| 12 | https://hairtypequiz.hair/blog/3b-hair-care-routine.html | evidence pass Nov 24 | todo | Submitted and indexed, last read 2026-11-11 |
-| 13 | https://hairtypequiz.hair/blog/silk-bonnet-vs-satin-pillowcase.html | evidence pass Nov 24 | todo | Submitted and indexed, last read 2026-11-10 |
-| 14 | https://hairtypequiz.hair/blog/best-satin-bonnets-pillowcases-natural-hair.html | claims table fixed Nov 24 | todo | Submitted and indexed, last read 2026-11-13 |
-| 15 | https://hairtypequiz.hair/blog/moisture-vs-protein-balance.html | evidence pass Nov 24 | todo | Submitted and indexed, last read 2026-11-09 |
-| 16 | https://hairtypequiz.hair/ | rating wording fixed Nov 24; badge claim fixed Nov 30 | todo | check |
-| 17 | https://hairtypequiz.hair/blog/4a-hair-care-routine.html | upgraded Nov 7, Google last read Sep 27 | todo | Crawled - currently not indexed |
-| 18 | https://hairtypequiz.hair/blog/protective-styles-for-natural-hair.html | upgraded Nov 7, last read Jul 28 | todo | Crawled - currently not indexed |
-| 19 | https://hairtypequiz.hair/blog/scalp-care-routine-natural-hair.html | upgraded Nov 7, last read Sep 28 | todo | Crawled - currently not indexed |
-| 20 | https://hairtypequiz.hair/blog/baggy-method-natural-hair.html | upgraded Nov 7, last read Oct 22 | todo | Crawled - currently not indexed |
-| 21 | https://hairtypequiz.hair/blog/best-shampoos-natural-hair.html | roundup, research pass Nov 23 | todo | Submitted and indexed |
-| 22 | https://hairtypequiz.hair/blog/3c-hair-care-routine.html | quiz routine box Nov 30, pos 7.2, 281 impr/wk | todo | Submitted and indexed |
-| 23 | https://hairtypequiz.hair/blog/3b-vs-3c-curls.html | quiz routine box Nov 30, pos 7.6 | todo | Submitted and indexed |
-| 24 | https://hairtypequiz.hair/blog/how-to-grow-4c-hair-faster.html | quiz routine box Nov 30, pos 9.1 | todo | Submitted and indexed |
-| 25 | https://hairtypequiz.hair/blog/best-deep-conditioners-natural-hair.html | roundup, labels fixed Nov 23 | todo | Submitted and indexed |
-| 26 | https://hairtypequiz.hair/blog/deep-conditioning-natural-hair.html | research pass Nov 23, pos ~35 | todo | Submitted and indexed |
-| 27 | https://hairtypequiz.hair/blog/protein-treatment-for-natural-hair.html | schedule table Nov 23, pos 6.6 query | todo | Submitted and indexed |
-| 28 | https://hairtypequiz.hair/blog/2c-hair-care-routine.html | research pass Nov 23 | todo | Submitted and indexed |
-| 29 | https://hairtypequiz.hair/blog/loc-method-beginners-guide.html | research pass Nov 23 | todo | Submitted and indexed |
-| 30 | https://hairtypequiz.hair/blog/4c-hair-care-routine.html | wash page merged in Nov 22 | todo | Submitted and indexed |
-| 31 | https://hairtypequiz.hair/blog/co-washing-natural-hair.html | crawled-not-indexed Nov 23, product fixed | todo | Crawled - currently not indexed |
-| 32 | https://hairtypequiz.hair/blog/best-edge-control-natural-hair.html | products fixed Nov 23 | todo | Submitted and indexed |
-| 33 | https://hairtypequiz.hair/blog/best-bond-builders-natural-hair.html | unknown to Google, products fixed | todo | URL is unknown to Google |
-| 34 | https://hairtypequiz.hair/blog/natural-hair-shrinkage.html | claims fixed Nov 23 | todo | Submitted and indexed |
-| 35 | https://hairtypequiz.hair/blog/castor-oil-for-hair-growth.html | claims fixed Nov 23 | todo | Submitted and indexed |
-| 36 | https://hairtypequiz.hair/blog/twist-out-natural-hair.html | short version Nov 22 | todo | Submitted and indexed |
-| 37 | https://hairtypequiz.hair/blog/rice-water-for-hair-growth.html | unknown to Google | todo | URL is unknown to Google |
-| 38 | https://hairtypequiz.hair/blog/acv-rinse-natural-hair.html | unknown to Google | todo | URL is unknown to Google |
-| 39 | https://hairtypequiz.hair/blog/wavy-hair-routine-beginners.html | discovered, not crawled | todo | Discovered - currently not indexed |
-| 40 | https://hairtypequiz.hair/blog/finger-coils-natural-hair.html | discovered, not crawled | todo | Discovered - currently not indexed |
-| 41 | https://hairtypequiz.hair/blog/hair-breakage-vs-shedding.html | discovered, not crawled | todo | Discovered - currently not indexed |
-| 42 | https://hairtypequiz.hair/blog/best-hair-steamer-natural-hair.html | discovered, not crawled | todo | Discovered - currently not indexed |
-| 43 | https://hairtypequiz.hair/blog/best-heat-protectants-natural-hair.html | discovered, not crawled | todo | Discovered - currently not indexed |
-| 44 | https://hairtypequiz.hair/blog/best-clarifying-shampoos-natural-hair.html | discovered, not crawled | todo | Discovered - currently not indexed |
-| 45 | https://hairtypequiz.hair/blog/how-to-find-your-hair-type.html | crawled-not-indexed Nov 10 | todo | Crawled - currently not indexed |
+| 12 | https://hairtypequiz.hair/blog/best-curl-creams-4c-hair.html | in-post diagram Dec 5; 983 impr/28d, pos 10.1 | todo | Submitted and indexed |
+| 13 | https://hairtypequiz.hair/blog/hot-oil-treatment-natural-hair.html | in-post diagram Dec 5; 438 impr/28d, pos 18.0 | todo | Submitted and indexed |
+| 14 | https://hairtypequiz.hair/blog/3b-hair-care-routine.html | evidence pass Nov 24 | todo | Submitted and indexed, last read 2026-11-11 |
+| 15 | https://hairtypequiz.hair/blog/silk-bonnet-vs-satin-pillowcase.html | evidence pass Nov 24 | todo | Submitted and indexed, last read 2026-11-10 |
+| 16 | https://hairtypequiz.hair/blog/best-satin-bonnets-pillowcases-natural-hair.html | claims table fixed Nov 24 | todo | Submitted and indexed, last read 2026-11-13 |
+| 17 | https://hairtypequiz.hair/blog/moisture-vs-protein-balance.html | evidence pass Nov 24 | todo | Submitted and indexed, last read 2026-11-09 |
+| 18 | https://hairtypequiz.hair/ | rating wording fixed Nov 24; badge claim fixed Nov 30 | todo | check |
+| 19 | https://hairtypequiz.hair/blog/4a-hair-care-routine.html | upgraded Nov 7, Google last read Sep 27 | todo | Crawled - currently not indexed |
+| 20 | https://hairtypequiz.hair/blog/protective-styles-for-natural-hair.html | upgraded Nov 7, last read Jul 28 | todo | Crawled - currently not indexed |
+| 21 | https://hairtypequiz.hair/blog/scalp-care-routine-natural-hair.html | upgraded Nov 7, last read Sep 28 | todo | Crawled - currently not indexed |
+| 22 | https://hairtypequiz.hair/blog/baggy-method-natural-hair.html | upgraded Nov 7, last read Oct 22 | todo | Crawled - currently not indexed |
+| 23 | https://hairtypequiz.hair/blog/best-shampoos-natural-hair.html | roundup, research pass Nov 23 | todo | Submitted and indexed |
+| 24 | https://hairtypequiz.hair/blog/3c-hair-care-routine.html | quiz routine box Nov 30, pos 7.2, 281 impr/wk | todo | Submitted and indexed |
+| 25 | https://hairtypequiz.hair/blog/3b-vs-3c-curls.html | quiz routine box Nov 30, pos 7.6 | todo | Submitted and indexed |
+| 26 | https://hairtypequiz.hair/blog/how-to-grow-4c-hair-faster.html | quiz routine box Nov 30, pos 9.1 | todo | Submitted and indexed |
+| 27 | https://hairtypequiz.hair/blog/best-deep-conditioners-natural-hair.html | roundup, labels fixed Nov 23 | todo | Submitted and indexed |
+| 28 | https://hairtypequiz.hair/blog/deep-conditioning-natural-hair.html | research pass Nov 23, pos ~35 | todo | Submitted and indexed |
+| 29 | https://hairtypequiz.hair/blog/protein-treatment-for-natural-hair.html | schedule table Nov 23, pos 6.6 query | todo | Submitted and indexed |
+| 30 | https://hairtypequiz.hair/blog/2c-hair-care-routine.html | research pass Nov 23 | todo | Submitted and indexed |
+| 31 | https://hairtypequiz.hair/blog/loc-method-beginners-guide.html | research pass Nov 23 | todo | Submitted and indexed |
+| 32 | https://hairtypequiz.hair/blog/4c-hair-care-routine.html | wash page merged in Nov 22 | todo | Submitted and indexed |
+| 33 | https://hairtypequiz.hair/blog/co-washing-natural-hair.html | crawled-not-indexed Nov 23, product fixed | todo | Crawled - currently not indexed |
+| 34 | https://hairtypequiz.hair/blog/best-edge-control-natural-hair.html | products fixed Nov 23 | todo | Submitted and indexed |
+| 35 | https://hairtypequiz.hair/blog/best-bond-builders-natural-hair.html | unknown to Google, products fixed | todo | URL is unknown to Google |
+| 36 | https://hairtypequiz.hair/blog/natural-hair-shrinkage.html | claims fixed Nov 23 | todo | Submitted and indexed |
+| 37 | https://hairtypequiz.hair/blog/castor-oil-for-hair-growth.html | claims fixed Nov 23 | todo | Submitted and indexed |
+| 38 | https://hairtypequiz.hair/blog/twist-out-natural-hair.html | short version Nov 22 | todo | Submitted and indexed |
+| 39 | https://hairtypequiz.hair/blog/rice-water-for-hair-growth.html | unknown to Google | todo | URL is unknown to Google |
+| 40 | https://hairtypequiz.hair/blog/acv-rinse-natural-hair.html | unknown to Google | todo | URL is unknown to Google |
+| 41 | https://hairtypequiz.hair/blog/wavy-hair-routine-beginners.html | discovered, not crawled | todo | Discovered - currently not indexed |
+| 42 | https://hairtypequiz.hair/blog/finger-coils-natural-hair.html | discovered, not crawled | todo | Discovered - currently not indexed |
+| 43 | https://hairtypequiz.hair/blog/hair-breakage-vs-shedding.html | discovered, not crawled | todo | Discovered - currently not indexed |
+| 44 | https://hairtypequiz.hair/blog/best-hair-steamer-natural-hair.html | discovered, not crawled | todo | Discovered - currently not indexed |
+| 45 | https://hairtypequiz.hair/blog/best-heat-protectants-natural-hair.html | discovered, not crawled | todo | Discovered - currently not indexed |
+| 46 | https://hairtypequiz.hair/blog/best-clarifying-shampoos-natural-hair.html | discovered, not crawled | todo | Discovered - currently not indexed |
+| 47 | https://hairtypequiz.hair/blog/how-to-find-your-hair-type.html | crawled-not-indexed Nov 10 | todo | Crawled - currently not indexed |

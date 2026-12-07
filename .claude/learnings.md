@@ -86,6 +86,7 @@ Free pitches only (owner: up to 10/week since Nov 24; replies need the owner's O
 
 | Date | Site | Contact | Page / offer | Status |
 |---|---|---|---|---|
+| 2026-12-07 | Adoptive Families | customerservice@ | Broken-link replacement: hair type chart for "Keeping Up Appearances" | Not in this log when found; sent 15:04 UTC from the owner's Gmail (not by the Dec 7 weekly session). customerservice@ forwards to two additude.com staff, and both forwards bounced (relay denied), so it likely never reached a person. The body also carried a Google-redirect URL for the old link and called the chart "photos" (it is drawings). No follow-up; if retried, find a direct editor address and fix both. |
 | 2026-11-19 | Hair Is Curly | editorial@ | Guest post: porosity research | Declined Nov 20 |
 | 2026-11-19 | Curl Warehouse | hello@ | Paid guest post (their store links) | No follow-ups (their request) |
 | 2026-11-19 | Quicksilver Hair | joli@ | Porosity research tables | Followed up Nov 26 (+ #float-test row) |

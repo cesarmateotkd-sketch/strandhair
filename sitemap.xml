@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://hairtypequiz.hair/</loc>
     <lastmod>2026-11-22</lastmod>
@@ -14,9 +14,12 @@
   </url>
   <url>
     <loc>https://hairtypequiz.hair/blog/loc-method-beginners-guide.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://hairtypequiz.hair/images/diagram-loc-vs-lco-layers.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://hairtypequiz.hair/blog/how-to-find-your-hair-type.html</loc>
@@ -38,9 +41,12 @@
   </url>
   <url>
     <loc>https://hairtypequiz.hair/blog/3b-vs-3c-curls.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://hairtypequiz.hair/images/diagram-3b-vs-3c-curl-width.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://hairtypequiz.hair/blog/protein-treatment-for-natural-hair.html</loc>
@@ -158,9 +164,12 @@
   </url>
   <url>
     <loc>https://hairtypequiz.hair/blog/3c-hair-care-routine.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://hairtypequiz.hair/images/diagram-3c-low-porosity-layers.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://hairtypequiz.hair/blog/3b-hair-care-routine.html</loc>
@@ -224,9 +233,12 @@
   </url>
   <url>
     <loc>https://hairtypequiz.hair/blog/hot-oil-treatment-natural-hair.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://hairtypequiz.hair/images/diagram-hot-oil-treatment-steps.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://hairtypequiz.hair/blog/acv-rinse-natural-hair.html</loc>
@@ -284,9 +296,12 @@
   </url>
   <url>
     <loc>https://hairtypequiz.hair/blog/best-gels-natural-hair.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://hairtypequiz.hair/images/diagram-gel-types-hold-cast.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://hairtypequiz.hair/blog/best-hair-steamer-natural-hair.html</loc>
@@ -338,15 +353,21 @@
   </url>
   <url>
     <loc>https://hairtypequiz.hair/blog/silk-press-4c-hair-at-home.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://hairtypequiz.hair/images/diagram-silk-press-heat.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://hairtypequiz.hair/blog/best-curl-creams-4c-hair.html</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://hairtypequiz.hair/images/diagram-curl-creams-4c-hold.png</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://hairtypequiz.hair/hair-type-chart.html</loc>

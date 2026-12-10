@@ -89,7 +89,7 @@ Free pitches only (owner: up to 10/week since Nov 24; replies need the owner's O
 |---|---|---|---|---|
 | 2026-12-09 | Curl Centric (Kira and Kenneth Byrd, independent publisher since 2008, "no paid placements"; Curly Girl Method guide updated Nov 27 2026) | admin@curlcentric.com | #silicones; idea "Silicones and curls: what the studies actually tested" | Sent |
 | 2026-12-09 | Margaux Salon (London, 3 salons; "Mixed heritage children's hair care", Jul 2026) | hello@margauxsalon.co.uk | #detangle-often; idea "Hard water and curls in London: when to clarify, and how often" | Sent |
-| 2026-12-09 | Blake Charles Salon (San Francisco; "The Science of Healthy Hair Growth", Nov 3 2026) | guest@blakecharlessalons.com | #not-growing; idea "Why curly hair seems stuck at one length" | Sent |
+| 2026-12-09 | Blake Charles Salon (San Francisco; "The Science of Healthy Hair Growth", Nov 3 2026) | guest@blakecharlessalons.com | #not-growing; idea "Why curly hair seems stuck at one length" | **Blocked Dec 9** (mailer-daemon: message blocked by the recipient server). Not resent; info@ on the same domain is the only other address |
 | 2026-12-07 | Oak Foster Care (UK) | info@oakfostering.co.uk | Dec 7 batch, approved by the owner and sent from their Claude Duet chat (see note below; logged Dec 9) | Sent; no reply by Dec 9 |
 | 2026-12-07 | American Adoptions | editors@americanadoptions.com | Same batch (logged Dec 9) | Sent; no reply by Dec 9 |
 | 2026-12-07 | Wisconsin Family Connections Center | info@wifamilyconnectionscenter.org | Same batch (logged Dec 9) | Sent; no reply by Dec 9 |

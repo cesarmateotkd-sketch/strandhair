@@ -87,6 +87,11 @@ Free pitches only (owner: up to 10/week since Nov 24; replies need the owner's O
 
 | Date | Site | Contact | Page / offer | Status |
 |---|---|---|---|---|
+| 2026-12-11 | The Fostering Network (UK) | info@fostering.net | Hair type chart for carers (owner's Duet chat, 03:36 UTC; logged by the inbox scan) | Autoreply Dec 11 |
+| 2026-12-11 | Curls Coils and CIC (foster carer training) | hello@curlscoilsandcic.com | Hair type chart (owner's Duet chat) | Sent |
+| 2026-12-11 | Curls and Caregivers (caregiver workshops) | curlsandcaregivers@gmail.com | Hair type chart (owner's Duet chat) | Sent |
+| 2026-12-11 | Kids Hair Play (UK) | info@kidshairplay.co.uk | Kids' hair type chart for their tips page (owner's Duet chat) | Sent |
+| 2026-12-11 | Oklahoma DHS post-adoption help | cwspostadoptionhelp@okdhs.org | Hair type chart for transracial adoption resources (owner's Duet chat) | Sent |
 | 2026-12-09 | Curl Centric (Kira and Kenneth Byrd, independent publisher since 2008, "no paid placements"; Curly Girl Method guide updated Nov 27 2026) | admin@curlcentric.com | #silicones; idea "Silicones and curls: what the studies actually tested" | Sent |
 | 2026-12-09 | Margaux Salon (London, 3 salons; "Mixed heritage children's hair care", Jul 2026) | hello@margauxsalon.co.uk | #detangle-often; idea "Hard water and curls in London: when to clarify, and how often" | Sent |
 | 2026-12-09 | Blake Charles Salon (San Francisco; "The Science of Healthy Hair Growth", Nov 3 2026) | guest@blakecharlessalons.com | #not-growing; idea "Why curly hair seems stuck at one length" | **Blocked Dec 9** (mailer-daemon: message blocked by the recipient server). Not resent; info@ on the same domain is the only other address |

@@ -64,6 +64,7 @@ h1{font-variant-numeric:lining-nums;font-family:'Cormorant Garamond',serif;font-
 .chart{max-width:620px;margin:36px auto 0;}
 .chart img{display:block;width:100%;height:auto;border:1px solid var(--sand);box-shadow:0 14px 44px rgba(61,43,31,.16);background:var(--cream);}
 .actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:22px 0 56px;}
+.handout-note{flex-basis:100%;max-width:520px;text-align:center;font-size:13.5px;line-height:1.55;color:var(--muted);margin:4px auto 0;}
 .btn{display:inline-block;padding:12px 20px;font-family:'DM Sans',sans-serif;font-size:14px;font-weight:500;letter-spacing:.03em;border-radius:3px;cursor:pointer;text-decoration:none;border:1px solid var(--espresso);}
 .btn-dark{background:var(--espresso);color:#FAF7F2;}
 .btn-dark:hover{background:#2A1D14;}
@@ -210,7 +211,9 @@ a:focus-visible,button:focus-visible,textarea:focus-visible{outline:2px solid #8
   <div class="actions">
     <a class="btn btn-dark" href="/images/hair-type-chart.png" download="strand-hair-type-chart.png" id="dl">Download the chart</a>
     <button class="btn btn-line" type="button" id="print">Print the chart</button>
+    <a class="btn btn-line" href="/downloads/strand-hair-type-chart.pdf" download="strand-hair-type-chart.pdf" id="pdf">Printable PDF handout</a>
     <a class="btn btn-line" href="#embed">Put it on your site</a>
+    <p class="handout-note">The PDF is a one-page US Letter handout for caregiver trainings and classrooms, with all 12 types and how to read hair against the chart. It prints clearly in black and white.</p>
   </div>
 
   <section class="sec">
@@ -293,6 +296,7 @@ document.getElementById('copy').addEventListener('click',function(){
   else{t.select();document.execCommand('copy');done();}
 });
 document.getElementById('dl').addEventListener('click',function(){gtag('event','chart_download');});
+document.getElementById('pdf').addEventListener('click',function(){gtag('event','chart_pdf_download');});
 </script>
 </body>
 </html>

@@ -92,6 +92,7 @@ Free pitches only (owner: up to 10/week since Nov 24; replies need the owner's O
 | 2026-12-11 | The Fostering Network (UK) | info@fostering.net | Hair type chart for carers (owner's Duet chat, 03:36 UTC; logged by the inbox scan) | Autoreply Dec 11 |
 | 2026-12-11 | Curls Coils and CIC (foster carer training) | hello@curlscoilsandcic.com | Hair type chart (owner's Duet chat) | Sent |
 | 2026-12-11 | Curls and Caregivers (caregiver workshops) | curlsandcaregivers@gmail.com | Hair type chart (owner's Duet chat) | Sent |
+| 2026-12 (owner, Duet chat) | California Alliance of Caregivers (Textured Hair Care page) | bkonoske@cacaregivers.org | Hair type chart | Replied Dec 16: offered a $500 sponsorship for the link. Paid link, so declined; decline drafted Dec 17 (not sent). No follow-up. |
 | 2026-12-11 | Kids Hair Play (UK) | info@kidshairplay.co.uk | Kids' hair type chart for their tips page (owner's Duet chat) | Sent |
 | 2026-12-11 | Oklahoma DHS post-adoption help | cwspostadoptionhelp@okdhs.org | Hair type chart for transracial adoption resources (owner's Duet chat) | Sent |
 | 2026-12-09 | Curl Centric (Kira and Kenneth Byrd, independent publisher since 2008, "no paid placements"; Curly Girl Method guide updated Nov 27 2026) | admin@curlcentric.com | #silicones; idea "Silicones and curls: what the studies actually tested" | Followed up Dec 16 (#sulfates; idea "Do curls really need sulfate-free shampoo? What the studies tested") |

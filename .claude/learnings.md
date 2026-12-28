@@ -89,7 +89,7 @@ Goal: revenue (Amazon Associates, the $12 guide, later brand affiliates and AdSe
 - **Dec 21 (week Dec 14–20 vs Dec 7–13, GSC):** impressions 89 → 131, clicks 0 → 0, avg position 56.9 → 34.0. Daily impressions rose from 6 (Dec 14) to 27–31 (Dec 16–19) and positions improved (23–41): a small early recovery, still ~5% of the late-November level. Pages with impressions: ACV rinse 26 (pos 18), hot oil 23 (pos 22.5; "how to do a hot oil treatment on natural hair" pos 1), home 15, 3B vs 3C 13 (pos 1.5), hair type chart 13 (pos 3.9). Indexing: 62/63 indexed; rice water fell to crawled-not-indexed (crawled Dec 20). GA4 Dec 14–20: 115 sessions, 102 excluding Facebook (14.6/day, from 8.9); Pinterest 19 sessions (from 7), Google organic 0; quiz_complete 15 (13), affiliate_click 0 (3), sign_up 0. Mailchimp list 17. AdSense: not yet. The Dec 19 outreach run was cut off (see Mistakes); week of Dec 14 ended 9 of 20. Kidsave link not yet on the EMBRACE page. E16 hold ends today.
 
 ## Outreach log
-Free pitches only (owner: up to 10/week since Nov 24; replies need the owner's OK). One follow-up per site after 7 days.
+Free pitches only (owner: up to 20/week and 10 per run since Dec 3; replies need the owner's OK). One follow-up per site after 7 days.
 
 | Date | Site | Contact | Page / offer | Status |
 |---|---|---|---|---|

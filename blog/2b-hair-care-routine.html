@@ -615,5 +615,6 @@ footer{background:var(--espresso);padding:48px 48px 28px;}
 function toggleNav(btn){const nav=btn.closest('nav');const isOpen=nav.classList.toggle('nav-open');btn.setAttribute('aria-expanded',isOpen);}
 document.querySelectorAll('.nav-links a').forEach(link=>{link.addEventListener('click',()=>{const nav=document.querySelector('nav');nav.classList.remove('nav-open');const btn=nav.querySelector('.nav-toggle');if(btn)btn.setAttribute('aria-expanded','false');});});
 </script>
+<script src="/js/affiliate.js?v=1" defer></script>
 </body>
 </html>

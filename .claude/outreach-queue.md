@@ -2,6 +2,8 @@
 
 **Status: HELD, recheck each site and for replies before sending; earliest Mon Jan 4.** Prepared Dec 30, 2026. None of these has been sent, and sending needs the coordinator's or owner's go-ahead.
 
+**Checked Jan 2, 2027** against the 44 outside pitches of Jan 1: no duplicates, and nothing sent to or received from any of the 7 addresses since Dec 28. All 7 stay HELD.
+
 Before sending:
 1. Count this week's outreach in the Gmail Sent folder (not the log). Cap: 20 a week, 10 per run.
 2. Search Gmail for each address: skip it if someone replied or another sender has already written.
